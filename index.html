@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Stackly · premium dining experience</title>
+  <!-- Google Font & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Navigation Bar -->
+  <header class="main-header" id="mainHeader">
+    <div class="header-container">
+      <div class="logo-area" id="logoRefresh">
+        <span class="logo-text">stackly</span>
+        <span class="logo-dot">✦</span>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li class="nav-item">
+            <a href="#home" class="nav-link" data-section="home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#menu" class="nav-link" data-section="menu">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a href="#dashboard" class="nav-link" data-section="dashboard">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a href="#reviews" class="nav-link" data-section="reviews">Reviews</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="auth-buttons">
+        <a href="#" class="btn-outline" id="signupBtn">Sign up</a>
+        <a href="#" class="btn-solid" id="loginBtn">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-wrapper" id="siteWrapper">
+    <main class="home-main">
+      <!-- Home Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-subtitle">Since 2020</span>
+            <h1>where <span class="highlight">flavours</span> meet the cloud</h1>
+            <p class="hero-description">Experience online dining like never before. Fresh ingredients, digital artistry, and stackly precision — delivered to your doorstep with love. Our chefs create masterpieces using locally sourced ingredients.</p>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number">150+</span>
+                <span class="stat-label">Dishes</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">12</span>
+                <span class="stat-label">Chefs</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">5k+</span>
+                <span class="stat-label">Happy Customers</span>
+              </div>
+            </div>
+            <div class="hero-cta">
+              <a href="#menu" class="btn-primary">explore menu <i class="fas fa-arrow-right"></i></a>
+              <a href="#" class="btn-secondary trigger-404">watch video <i class="fas fa-play"></i></a>
+            </div>
+          </div>
+          <div class="hero-gallery">
+            <div class="gallery-main">
+              <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Grilled Steak" loading="lazy">
+            </div>
+            <div class="gallery-grid">
+              <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Pasta" loading="lazy">
+              <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Dessert" loading="lazy">
+              <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Seafood" loading="lazy">
+              <img src="https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Cocktail" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="menu-section">
+        <div class="section-header">
+          <h2>Our <span class="sub-h">Menu</span></h2>
+          <p class="section-description">Discover our wide range of culinary delights</p>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card" data-detail="starters">
+            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Starters">
+            <h3>Starters</h3>
+            <p>12 items</p>
+          </div>
+          <div class="category-card" data-detail="mains">
+            <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Mains">
+            <h3>Mains</h3>
+            <p>18 items</p>
+          </div>
+          <div class="category-card" data-detail="desserts">
+            <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Desserts">
+            <h3>Desserts</h3>
+            <p>10 items</p>
+          </div>
+          <div class="category-card" data-detail="beverages">
+            <img src="https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Beverages">
+            <h3>Beverages</h3>
+            <p>15 items</p>
+          </div>
+        </div>
+
+        <div class="signature-grid">
+          <div class="signature-card" data-detail="truffle_pasta">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Truffle Pasta">
+              <span class="card-badge">Popular</span>
+            </div>
+            <div class="card-content">
+              <h3>Truffle Pasta</h3>
+              <p class="card-desc">Handmade pasta with black truffle, parmesan cream</p>
+              <div class="card-footer">
+                <span class="price">₹599</span>
+                <span class="rating">★★★★★ (124)</span>
+              </div>
+            </div>
+          </div>
+          <div class="signature-card" data-detail="grilled_steak">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Grilled Steak">
+              <span class="card-badge">Chef's Special</span>
+            </div>
+            <div class="card-content">
+              <h3>Grilled Ribeye</h3>
+              <p class="card-desc">300g prime ribeye, grilled to perfection</p>
+              <div class="card-footer">
+                <span class="price">₹1299</span>
+                <span class="rating">★★★★★ (89)</span>
+              </div>
+            </div>
+          </div>
+          <div class="signature-card" data-detail="molten_lava">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Molten Lava">
+              <span class="card-badge">Must Try</span>
+            </div>
+            <div class="card-content">
+              <h3>Molten Lava</h3>
+              <p class="card-desc">Dark chocolate cake with gooey center</p>
+              <div class="card-footer">
+                <span class="price">₹299</span>
+                <span class="rating">★★★★★ (156)</span>
+              </div>
+            </div>
+          </div>
+          <div class="signature-card" data-detail="berry_smash">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Berry Smash">
+              <span class="card-badge">Refreshing</span>
+            </div>
+            <div class="card-content">
+              <h3>Berry Smash</h3>
+              <p class="card-desc">Fresh berries, mint, lime, and soda</p>
+              <div class="card-footer">
+                <span class="price">₹199</span>
+                <span class="rating">★★★★★ (78)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dashboard Section -->
+      <section id="dashboard" class="dashboard-section">
+        <div class="section-header">
+          <h2>Restaurant <span class="sub-h">Dashboard</span></h2>
+          <p class="section-description">Real-time insights and analytics</p>
+        </div>
+        <div class="offers-grid">
+          <div class="offer-card" data-detail="happy_hours">
+            <div class="offer-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h4>Happy Hours</h4>
+            <p class="offer-desc">4pm-7pm · 20% off beverages</p>
+          </div>
+          <div class="offer-card" data-detail="family_deal">
+            <div class="offer-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h4>Family Feast</h4>
+            <p class="offer-desc">2 mains + 2 desserts · ₹1999</p>
+          </div>
+          <div class="offer-card" data-detail="first_order">
+            <div class="offer-icon">
+              <i class="fas fa-gift"></i>
+            </div>
+            <h4>First Order</h4>
+            <p class="offer-desc">15% off + free dessert</p>
+          </div>
+          <div class="offer-card" data-detail="birthday">
+            <div class="offer-icon">
+              <i class="fas fa-cake-candles"></i>
+            </div>
+            <h4>Birthday</h4>
+            <p class="offer-desc">Free dessert + 10% off</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="section-header">
+          <h2>Contact <span class="sub-h">Information</span></h2>
+          <p class="section-description">Get in touch with us</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card" data-detail="hours">
+            <i class="fas fa-clock"></i>
+            <h3>Opening Hours</h3>
+            <p>Mon-Thu: 11am-11pm</p>
+            <p>Fri-Sun: 10am-12am</p>
+          </div>
+          <div class="info-card" data-detail="location">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Our Location</h3>
+            <p>chinna thirupathi, salem</p>
+            <p>636301 · near old temple</p>
+          </div>
+          <div class="info-card" data-detail="contact_info">
+            <i class="fas fa-phone-alt"></i>
+            <h3>Contact</h3>
+            <p>+91 98765 43210</p>
+            <p>hello@stackly.com</p>
+          </div>
+          <div class="info-card" data-detail="private_dining">
+            <i class="fas fa-glass-cheers"></i>
+            <h3>Private Dining</h3>
+            <p>Up to 40 guests</p>
+            <p>Custom menus available</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery" class="gallery-section">
+        <div class="section-header">
+          <h2>Visual <span class="sub-h">Moments</span></h2>
+          <p class="section-description">A glimpse into our culinary world</p>
+        </div>
+        <div class="gallery-grid">
+          <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gallery 1" class="gallery-item" data-detail="gallery1">
+          <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gallery 2" class="gallery-item" data-detail="gallery2">
+          <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gallery 3" class="gallery-item" data-detail="gallery3">
+          <img src="https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gallery 4" class="gallery-item" data-detail="gallery4">
+          <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gallery 5" class="gallery-item" data-detail="gallery5">
+          <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Gallery 6" class="gallery-item" data-detail="gallery6">
+        </div>
+      </section>
+
+      <!-- Reviews Section -->
+      <section id="reviews" class="reviews-section">
+        <div class="section-header">
+          <h2>Guest <span class="sub-h">Reviews</span></h2>
+          <p class="section-description">What our customers say</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-detail="testimonial1">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">"The best dining experience in Salem! The truffle pasta is divine."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Priya K.</span>
+            </div>
+          </div>
+          <div class="testimonial-card" data-detail="testimonial2">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">"Incredible food and ambiance. Grilled steak was perfect."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Raj M.</span>
+            </div>
+          </div>
+          <div class="testimonial-card" data-detail="testimonial3">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">"Excellent vegetarian options! Highly recommended."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Sarah J.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chef's Special Section -->
+      <section class="chef-special-section">
+        <div class="special-container" data-detail="chef_special">
+          <div class="special-image">
+            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Chef Special">
+          </div>
+          <div class="special-content">
+            <span class="special-tag">Chef's Special 2026</span>
+            <h2>Lobster Thermidor</h2>
+            <p class="special-description">Fresh Atlantic lobster with creamy mustard sauce, topped with cheese and broiled. Served with herb-roasted potatoes.</p>
+            <div class="special-meta">
+              <div class="meta-item">
+                <span class="meta-label">Time</span>
+                <span class="meta-value">25-30 mins</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Serves</span>
+                <span class="meta-value">1 person</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Calories</span>
+                <span class="meta-value">650 kcal</span>
+              </div>
+            </div>
+            <div class="special-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-value">₹1299</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer - 4 Social Media Icons (Instagram, Facebook, YouTube, LinkedIn) -->
+    <footer class="main-footer">
+      <div class="footer-container">
+        <div class="footer-row">
+          <div class="footer-col">
+            <h4 class="footer-logo" id="footerLogoRefresh">stackly</h4>
+            <div class="footer-address">
+              <p><i class="fas fa-map-pin"></i> chinna thirupathi, salem · 636301</p>
+              <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+              <p><i class="fas fa-envelope"></i> hello@stackly.com</p>
+            </div>
+            <div class="footer-social">
+              <a href="#" class="social-icon trigger-404"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon trigger-404"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon trigger-404"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-icon trigger-404"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#" class="footer-link trigger-404">About Us</a></li>
+              <li><a href="#" class="footer-link trigger-404">Careers</a></li>
+              <li><a href="#" class="footer-link trigger-404">Privacy</a></li>
+              <li><a href="#" class="footer-link trigger-404">Terms</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Our Menu</h4>
+            <ul>
+              <li><a href="#" class="footer-link trigger-404">Starters</a></li>
+              <li><a href="#" class="footer-link trigger-404">Main Course</a></li>
+              <li><a href="#" class="footer-link trigger-404">Desserts</a></li>
+              <li><a href="#" class="footer-link trigger-404">Beverages</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Restaurant</h4>
+            <ul>
+              <li><a href="#" class="footer-link trigger-404">Reservations</a></li>
+              <li><a href="#" class="footer-link trigger-404">Events</a></li>
+              <li><a href="#" class="footer-link trigger-404">Catering</a></li>
+              <li><a href="#" class="footer-link trigger-404">Feedback</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="copyright">© 2026 stackly. All rights reserved.</p>
+          <p class="weather">High UV · Now</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Signup Modal -->
+  <div class="auth-modal hidden" id="signupModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Create Account</h2>
+      <p class="modal-subtitle">Join stackly for exclusive offers</p>
+      <form id="signupForm">
+        <div class="form-group">
+          <input type="text" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="password" placeholder="Password" required>
+        </div>
+        <div class="form-group">
+          <input type="password" placeholder="Confirm Password" required>
+        </div>
+        <button type="submit" class="btn-solid btn-block">Sign Up</button>
+      </form>
+      <div class="modal-footer">
+        <button class="back-btn" id="signupBackBtn"><i class="fas fa-arrow-left"></i> Back</button>
+        <p>Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="auth-modal hidden" id="loginModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Welcome Back</h2>
+      <p class="modal-subtitle">Log in to your account</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="password" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn-solid btn-block">Log In</button>
+      </form>
+      <div class="modal-footer">
+        <button class="back-btn" id="loginBackBtn"><i class="fas fa-arrow-left"></i> Back</button>
+        <p>Don't have an account? <a href="#" id="switchToSignup">Sign up</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 404 Error Page -->
+  <div class="error-overlay hidden" id="errorPage">
+    <div class="error-card">
+      <span class="error-code">404</span>
+      <h2>Page Not Found</h2>
+      <p>The link you requested could not be found. Please return to our homepage.</p>
+      <div class="error-actions">
+        <button class="back-home-btn" id="backFromError"><i class="fas fa-home"></i> Back to Home</button>
+        <button class="back-btn" id="errorBackBtn"><i class="fas fa-arrow-left"></i> Go Back</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
